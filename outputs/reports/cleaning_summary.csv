@@ -1,0 +1,67 @@
+section,column,detail
+clipped_fraction,average_price,0 rows clipped (~0.000)
+clipped_fraction,value_sales,147 rows clipped (~0.073)
+clipped_fraction,volume_sales,94 rows clipped (~0.047)
+clipped_fraction,volume_sales_is_zero,0 rows clipped (~0.000)
+clipped_fraction,year,0 rows clipped (~0.000)
+dropped_all_missing,price_bracket,removed from dataset (all values missing)
+dropped_all_missing,size,removed from dataset (all values missing)
+dtype_changes,average_price,float64 -> float64
+dtype_changes,brand,object -> object
+dtype_changes,city,object -> object
+dtype_changes,class,object -> object
+dtype_changes,manufacturer,object -> object
+dtype_changes,month,int64 -> float64
+dtype_changes,price_bracket,float64 -> None
+dtype_changes,size,float64 -> None
+dtype_changes,sku,object -> object
+dtype_changes,store_name,object -> object
+dtype_changes,value_sales,float64 -> float64
+dtype_changes,volume_sales,float64 -> float64
+dtype_changes,volume_sales_is_zero,None -> int32
+dtype_changes,year,int64 -> float64
+duplicates,__all__,before=0 after=0
+imputation_categorical,brand,filled with mode='hilal'
+imputation_categorical,city,filled with mode='al baha'
+imputation_categorical,class,filled with mode='sunflower'
+imputation_categorical,manufacturer,filled with mode='al hilal industries'
+imputation_categorical,sku,filled with mode='GULF GOLD COCONUT 3L TWIN PACK'
+imputation_categorical,store_name,filled with mode='HM No  57168  GS-CENTER-YANBU MAIN RD  YANBU'
+imputation_numeric,average_price,filled with mean=60.99023
+imputation_numeric,month,filled with mean=6.6395
+imputation_numeric,value_sales,filled with mean=614.839355
+imputation_numeric,volume_sales,filled with mean=9.9721
+imputation_numeric,volume_sales_is_zero,filled with mean=0.0
+imputation_numeric,year,filled with mean=2022.9905
+imputed_fraction,average_price,0 filled (~0.000)
+imputed_fraction,brand,0 filled (~0.000)
+imputed_fraction,city,0 filled (~0.000)
+imputed_fraction,class,0 filled (~0.000)
+imputed_fraction,manufacturer,0 filled (~0.000)
+imputed_fraction,month,0 filled (~0.000)
+imputed_fraction,sku,0 filled (~0.000)
+imputed_fraction,store_name,0 filled (~0.000)
+imputed_fraction,value_sales,0 filled (~0.000)
+imputed_fraction,volume_sales,0 filled (~0.000)
+imputed_fraction,volume_sales_is_zero,0 filled (~0.000)
+imputed_fraction,year,0 filled (~0.000)
+missing_values,average_price,before=0 after=0
+missing_values,brand,before=0 after=0
+missing_values,city,before=0 after=0
+missing_values,class,before=0 after=0
+missing_values,manufacturer,before=0 after=0
+missing_values,month,before=0 after=0
+missing_values,price_bracket,before=2000 after=0
+missing_values,size,before=2000 after=0
+missing_values,sku,before=0 after=0
+missing_values,store_name,before=0 after=0
+missing_values,value_sales,before=0 after=0
+missing_values,volume_sales,before=0 after=0
+missing_values,volume_sales_is_zero,before=0 after=0
+missing_values,year,before=0 after=0
+outlier_capping_iqr,average_price,"clipped to [-28.156, 146.494]"
+outlier_capping_iqr,value_sales,"clipped to [-861.150, 1787.250]"
+outlier_capping_iqr,volume_sales,"clipped to [-13.450, 30.150]"
+outlier_capping_iqr,volume_sales_is_zero,"clipped to [0.000, 0.000]"
+outlier_capping_iqr,year,"clipped to [2019.000, 2027.000]"
+zero_volume,volume_sales_is_zero,rows=0
